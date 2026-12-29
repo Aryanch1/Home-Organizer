@@ -7,3 +7,5 @@ Builds a room by room declutter plan broken into small daily steps of about 15 t
 Use the `/home-organizer` command followed by the details the skill needs, or say "Help me organize my home" or "Declutter plan for my apartment".
 
 Created by Aryanmouli Cherupalli.
+
+A Claude skill by Aryanmouli Cherupalli.
